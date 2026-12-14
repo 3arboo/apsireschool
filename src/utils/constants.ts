@@ -1,0 +1,30 @@
+export const SITE = {
+  name: 'ASPIRE SCHOOL',
+  nameArabic: 'أسباير سكول',
+  slogan: 'KNOWLEDGE IS POWER',
+  sloganArabic: 'المعرفة قوة',
+  city: 'El Oued',
+  cityArabic: 'الوادي',
+  address: 'Cité 400 Logements, El Oued, Algeria',
+  addressArabic: 'حي 400 مسكن، الوادي، الجزائر',
+  phone: '0667260051',
+  phoneInternational: '+213667260051',
+  instagram: 'aspire_school39',
+  instagramUrl: 'https://instagram.com/aspire_school39',
+  facebookUrl: 'https://web.facebook.com/AspireSchool39/?locale=fr_FR&_rdc=1&_rdr',
+  whatsappUrl: 'https://wa.me/213667260051',
+} as const;
+
+export const ROUTES = {
+  home: '/',
+  about: '/about',
+  programs: '/programs',
+  course: (slug: string) => `/programs/${slug}`,
+  team: '/team',
+  trainer: (slug: string) => `/team/${slug}`,
+  gallery: '/gallery',
+  news: '/news',
+  article: (slug: string) => `/news/${slug}`,
+  register: '/register',
+  contact: '/contact',
+} as const;
