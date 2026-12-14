@@ -285,7 +285,7 @@ export default function RegistrationPage() {
             ))}
           </ol>
           <p className="mb-6 text-center text-sm font-bold text-charcoal-500">
-            {t('register.stepOf', { current: step, total: TOTAL_STEPS })} — {t(`register.step${step}`)}
+            {t('register.stepOf', { current: step, total: TOTAL_STEPS })}: {t(`register.step${step}`)}
           </p>
 
           <FormProvider {...methods}>
@@ -403,9 +403,9 @@ export default function RegistrationPage() {
                         {[
                           [t('register.fullName'), watch('fullName')],
                           [t('register.phone'), watch('phone')],
-                          [t('register.email'), watch('email') || '—'],
+                          [t('register.email'), watch('email') || 'N/A'],
                           [t('register.age'), String(watch('age') ?? '')],
-                          [t('register.course'), selectedCourse ? tx(selectedCourse.title) : '—'],
+                          [t('register.course'), selectedCourse ? tx(selectedCourse.title) : t('common.notProvided')],
                           [t('register.format'), t(`programs.format.${watch('format')}`)],
                         ].map(([label, value]) => (
                           <div key={label} className="flex justify-between gap-4 border-b border-gray-100 pb-2 last:border-0">

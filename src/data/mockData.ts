@@ -298,9 +298,9 @@ export const coursesData: Course[] = [
     isFeatured: true,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'دورة اللغة الإنجليزية للمحادثة', fr: 'Cours d’anglais conversationnel', en: 'English Conversation Course' },
     summary: {
@@ -334,9 +334,9 @@ export const coursesData: Course[] = [
       en: 'Certificate of completion from Aspire School at the end of the course.',
     },
     schedule: {
-      ar: 'السبت، الاثنين، الأربعاء — 16:00 إلى 17:30',
-      fr: 'Samedi, lundi, mercredi — 16h à 17h30',
-      en: 'Saturday, Monday, Wednesday — 4:00 PM to 5:30 PM',
+      ar: 'السبت، الاثنين، الأربعاء، من 16:00 إلى 17:30',
+      fr: 'Samedi, lundi et mercredi : 16h à 17h30',
+      en: 'Saturday, Monday, and Wednesday: 4:00 PM to 5:30 PM',
     },
   },
   {
@@ -354,11 +354,11 @@ export const coursesData: Course[] = [
     isFeatured: true,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
-    title: { ar: 'دورة اللغة الفرنسية — التعبير والقواعد', fr: 'Cours de français — expression et grammaire', en: 'French Course — Expression & Grammar' },
+    title: { ar: 'دورة اللغة الفرنسية: التعبير والقواعد', fr: 'Cours de français : expression et grammaire', en: 'French Course: Expression & Grammar' },
     summary: {
       ar: 'تقوية قواعد اللغة الفرنسية والتعبير الكتابي والشفهي لتلاميذ المدارس والطلبة.',
       fr: 'Renforcement de la grammaire et de l’expression écrite et orale pour collégiens et lycéens.',
@@ -390,9 +390,9 @@ export const coursesData: Course[] = [
       en: 'Certificate of completion from Aspire School.',
     },
     schedule: {
-      ar: 'الأحد والثلاثاء — 15:00 إلى 17:00',
-      fr: 'Dimanche et mardi — 15h à 17h',
-      en: 'Sunday and Tuesday — 3:00 PM to 5:00 PM',
+      ar: 'الأحد والثلاثاء، من 15:00 إلى 17:00',
+      fr: 'Dimanche et mardi : 15h à 17h',
+      en: 'Sunday and Tuesday: 3:00 PM to 5:00 PM',
     },
   },
   {
@@ -410,15 +410,15 @@ export const coursesData: Course[] = [
     isFeatured: false,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'أساسيات اللغة الألمانية A1', fr: 'Allemand débutant A1', en: 'German Basics A1' },
     summary: {
-      ar: 'ابدأ من الصفر في تعلم اللغة الألمانية — المستوى A1 مع شهادة إتمام.',
-      fr: 'Apprenez l’allemand de zéro — niveau A1 avec certificat de fin de cours.',
-      en: 'Start learning German from scratch — A1 level with a completion certificate.',
+      ar: 'ابدأ من الصفر في تعلم اللغة الألمانية، المستوى A1 مع شهادة إتمام.',
+      fr: 'Apprenez l’allemand de zéro, niveau A1 avec certificat de fin de cours.',
+      en: 'Start learning German from scratch, at A1 level, with a completion certificate.',
     },
     description: {
       ar: 'دورة تأسيسية في اللغة الألمانية من الصفر للمبتدئين تماماً، تغطي الأبجدية، التحيات، الأرقام، والجمل الأساسية للتعريف بالنفس والاستعمال اليومي.',
@@ -446,9 +446,9 @@ export const coursesData: Course[] = [
       en: 'Certificate of completion from Aspire School (A1 level).',
     },
     schedule: {
-      ar: 'يُحدد لاحقاً — قيد فتح باب الرغبات',
-      fr: 'À définir — en cours de planification',
-      en: 'To be confirmed — currently gathering interest',
+      ar: 'يُحدد لاحقاً، قيد فتح باب الرغبات',
+      fr: 'À définir, en cours de planification',
+      en: 'To be confirmed, currently gathering interest',
     },
   },
   {
@@ -466,9 +466,9 @@ export const coursesData: Course[] = [
     isFeatured: true,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'تحضير شهادة البكالوريا', fr: 'Préparation au BAC', en: 'BAC Preparation Program' },
     summary: {
@@ -492,9 +492,9 @@ export const coursesData: Course[] = [
       en: ['Mathematics', 'Natural sciences', 'Physics', 'Mock exams and detailed correction'],
     },
     audience: {
-      ar: 'تلاميذ السنة الثالثة ثانوي — شعب العلوم والرياضيات والتقني رياضي.',
-      fr: 'Élèves de 3e année secondaire — filières sciences, mathématiques et technique.',
-      en: 'Third-year secondary pupils — science, mathematics, and technical streams.',
+      ar: 'تلاميذ السنة الثالثة ثانوي، شعب العلوم والرياضيات والتقني رياضي.',
+      fr: 'Élèves de 3e année secondaire, filières sciences, mathématiques et technique.',
+      en: 'Third-year secondary pupils in science, mathematics, and technical streams.',
     },
     certificate: {
       ar: 'تقرير متابعة دوري وشهادة مشاركة.',
@@ -502,9 +502,9 @@ export const coursesData: Course[] = [
       en: 'Regular progress report and a participation certificate.',
     },
     schedule: {
-      ar: 'الجمعة والسبت — 09:00 إلى 13:00 + حصص مسائية',
-      fr: 'Vendredi et samedi — 9h à 13h + séances du soir',
-      en: 'Friday and Saturday — 9:00 AM to 1:00 PM + evening sessions',
+      ar: 'الجمعة والسبت، من 09:00 إلى 13:00، إضافة إلى حصص مسائية',
+      fr: 'Vendredi et samedi : 9h à 13h, plus des séances en soirée',
+      en: 'Friday and Saturday: 9:00 AM to 1:00 PM, plus evening sessions',
     },
   },
   {
@@ -522,9 +522,9 @@ export const coursesData: Course[] = [
     isFeatured: false,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'تحضير شهادة التعليم المتوسط (ب ب كالوريا)', fr: 'Préparation au BEM', en: 'BEM Preparation Program' },
     summary: {
@@ -558,9 +558,9 @@ export const coursesData: Course[] = [
       en: 'Participation certificate and progress report.',
     },
     schedule: {
-      ar: 'الخميس والسبت — 14:00 إلى 17:00',
-      fr: 'Jeudi et samedi — 14h à 17h',
-      en: 'Thursday and Saturday — 2:00 PM to 5:00 PM',
+      ar: 'الخميس والسبت، من 14:00 إلى 17:00',
+      fr: 'Jeudi et samedi : 14h à 17h',
+      en: 'Thursday and Saturday: 2:00 PM to 5:00 PM',
     },
   },
   {
@@ -578,9 +578,9 @@ export const coursesData: Course[] = [
     isFeatured: true,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'الخياطة والتفصيل', fr: 'Couture et confection', en: 'Sewing & Tailoring' },
     summary: {
@@ -614,9 +614,9 @@ export const coursesData: Course[] = [
       en: 'Training completion certificate from Aspire School.',
     },
     schedule: {
-      ar: 'الأحد والثلاثاء — 14:00 إلى 17:00',
-      fr: 'Dimanche et mardi — 14h à 17h',
-      en: 'Sunday and Tuesday — 2:00 PM to 5:00 PM',
+      ar: 'الأحد والثلاثاء، من 14:00 إلى 17:00',
+      fr: 'Dimanche et mardi : 14h à 17h',
+      en: 'Sunday and Tuesday: 2:00 PM to 5:00 PM',
     },
   },
   {
@@ -634,15 +634,15 @@ export const coursesData: Course[] = [
     isFeatured: true,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'التصوير ومونتاج الفيديو', fr: 'Photographie et montage vidéo', en: 'Photography & Video Editing' },
     summary: {
-      ar: 'من أساسيات التصوير إلى المونتاج الاحترافي — أطلق إبداعك البصري.',
-      fr: 'Des bases de la photo au montage pro — libérez votre créativité visuelle.',
-      en: 'From photography fundamentals to professional editing — unleash your visual creativity.',
+      ar: 'من أساسيات التصوير إلى المونتاج الاحترافي، أطلق إبداعك البصري.',
+      fr: 'Des bases de la photo au montage professionnel, libérez votre créativité visuelle.',
+      en: 'From photography fundamentals to professional editing, unleash your visual creativity.',
     },
     description: {
       ar: 'دورة متكاملة في التصوير الضوئي ومونتاج الفيديو تغطي التكوين، الإضاءة، التحرير، وأشهر برامج المونتاج، مع مشاريع تطبيقية حقيقية.',
@@ -670,9 +670,9 @@ export const coursesData: Course[] = [
       en: 'Training completion certificate from Aspire School.',
     },
     schedule: {
-      ar: 'الاثنين والأربعاء — 18:00 إلى 20:00',
-      fr: 'Lundi et mercredi — 18h à 20h',
-      en: 'Monday and Wednesday — 6:00 PM to 8:00 PM',
+      ar: 'الاثنين والأربعاء، من 18:00 إلى 20:00',
+      fr: 'Lundi et mercredi : 18h à 20h',
+      en: 'Monday and Wednesday: 6:00 PM to 8:00 PM',
     },
   },
   {
@@ -690,9 +690,9 @@ export const coursesData: Course[] = [
     isFeatured: false,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'الحلويات التقليدية والعصرية', fr: 'Pâtisserie traditionnelle et moderne', en: 'Traditional & Modern Pastry' },
     summary: {
@@ -726,9 +726,9 @@ export const coursesData: Course[] = [
       en: 'Training completion certificate from Aspire School.',
     },
     schedule: {
-      ar: 'السبت والأربعاء — 14:00 إلى 17:00',
-      fr: 'Samedi et mercredi — 14h à 17h',
-      en: 'Saturday and Wednesday — 2:00 PM to 5:00 PM',
+      ar: 'السبت والأربعاء، من 14:00 إلى 17:00',
+      fr: 'Samedi et mercredi : 14h à 17h',
+      en: 'Saturday and Wednesday: 2:00 PM to 5:00 PM',
     },
   },
   {
@@ -746,15 +746,15 @@ export const coursesData: Course[] = [
     isFeatured: false,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'فنون الماكياج', fr: 'Arts du maquillage', en: 'Makeup Arts' },
     summary: {
-      ar: 'دورة عملية في فنون الماكياج — من إعداد البشرة إلى الإطلالات المناسبة للمناسبات.',
-      fr: 'Cours pratique de maquillage — de la préparation de la peau aux looks événementiels.',
-      en: 'A hands-on makeup course — from skin preparation to event-ready looks.',
+      ar: 'دورة عملية في فنون الماكياج، من إعداد البشرة إلى الإطلالات المناسبة للمناسبات.',
+      fr: 'Cours pratique de maquillage, de la préparation de la peau aux looks événementiels.',
+      en: 'A hands-on makeup course, from skin preparation to event-ready looks.',
     },
     description: {
       ar: 'دورة في فنون الماكياج تشمل تحضير البشرة، تقنيات الماكياج النهاري والمسائي، ماكياج العروس، وأدوات المهنة وأصناف المنتجات.',
@@ -782,9 +782,9 @@ export const coursesData: Course[] = [
       en: 'Training completion certificate from Aspire School.',
     },
     schedule: {
-      ar: 'يُحدد لاحقاً — قيد فتح باب الرغبات',
-      fr: 'À définir — en cours de planification',
-      en: 'To be confirmed — currently gathering interest',
+      ar: 'يُحدد لاحقاً، قيد فتح باب الرغبات',
+      fr: 'À définir, en cours de planification',
+      en: 'To be confirmed, currently gathering interest',
     },
   },
   {
@@ -802,9 +802,9 @@ export const coursesData: Course[] = [
     isFeatured: false,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'الكهرباء الصناعية', fr: 'Électricité industrielle', en: 'Industrial Electricity' },
     summary: {
@@ -838,9 +838,9 @@ export const coursesData: Course[] = [
       en: 'Training completion certificate from Aspire School.',
     },
     schedule: {
-      ar: 'السبت والخميس — 15:00 إلى 18:00',
-      fr: 'Samedi et jeudi — 15h à 18h',
-      en: 'Saturday and Thursday — 3:00 PM to 5:00 PM',
+      ar: 'السبت والخميس، من 15:00 إلى 18:00',
+      fr: 'Samedi et jeudi : 15h à 18h',
+      en: 'Saturday and Thursday: 3:00 PM to 5:00 PM',
     },
   },
   {
@@ -858,9 +858,9 @@ export const coursesData: Course[] = [
     isFeatured: true,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'البرمجة والروبوتيك للأطفال', fr: 'Programmation et robotique pour enfants', en: 'Programming & Robotics for Kids' },
     summary: {
@@ -894,9 +894,9 @@ export const coursesData: Course[] = [
       en: 'Participation and project-completion certificate.',
     },
     schedule: {
-      ar: 'السبت — 10:00 إلى 12:00',
-      fr: 'Samedi — 10h à 12h',
-      en: 'Saturday — 10:00 AM to 12:00 PM',
+      ar: 'السبت، من 10:00 إلى 12:00',
+      fr: 'Samedi : 10h à 12h',
+      en: 'Saturday: 10:00 AM to 12:00 PM',
     },
   },
   {
@@ -914,11 +914,11 @@ export const coursesData: Course[] = [
     isFeatured: false,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
-    title: { ar: 'الإنجليزية عن بعد — برنامج مكثف', fr: 'Anglais en ligne — programme intensif', en: 'Online English Boost' },
+    title: { ar: 'الإنجليزية عن بعد: برنامج مكثف', fr: 'Anglais en ligne : programme intensif', en: 'Online English Boost' },
     summary: {
       ar: 'حصص إنجليزية مباشرة عبر الإنترنت لغير القادرين على الحضور المباشر.',
       fr: 'Cours d’anglais en direct en ligne pour ceux qui ne peuvent pas se déplacer.',
@@ -950,9 +950,9 @@ export const coursesData: Course[] = [
       en: 'Certificate of completion from Aspire School.',
     },
     schedule: {
-      ar: 'الثلاثاء والخميس — 19:00 إلى 20:30 (عبر الإنترنت)',
-      fr: 'Mardi et jeudi — 19h à 20h30 (en ligne)',
-      en: 'Tuesday and Thursday — 7:00 PM to 8:30 PM (online)',
+      ar: 'الثلاثاء والخميس، من 19:00 إلى 20:30 (عبر الإنترنت)',
+      fr: 'Mardi et jeudi : 19h à 20h30 (en ligne)',
+      en: 'Tuesday and Thursday: 7:00 PM to 8:30 PM (online)',
     },
   },
   {
@@ -970,9 +970,9 @@ export const coursesData: Course[] = [
     isFeatured: false,
     isSample: true,
     priceNote: {
-      ar: 'سعر توضيحي — اتصل بنا للتفاصيل',
-      fr: 'Tarif indicatif — contactez-nous',
-      en: 'Sample price note — contact us for details',
+    ar: 'سعر توضيحي: اتصل بنا للتفاصيل',
+    fr: 'Tarif indicatif : contactez-nous',
+    en: 'Sample price note: contact us for details',
     },
     title: { ar: 'الأنشطة الصيفية التعليمية', fr: 'Activités estivales éducatives', en: 'Educational Summer Activities' },
     summary: {
@@ -981,9 +981,9 @@ export const coursesData: Course[] = [
       en: 'A fun summer program blending education, entertainment, and safety for kids.',
     },
     description: {
-      ar: 'ننشئ بيئة صيفية مثالية لأطفالكم تجمع بين المرح والتعليم: ورشات إبداعية، أنشطة ثقافية، رياضية، وترفيهية. البرنامج مغلق حالياً — تابعونا للإعلان عن الدفعة القادمة.',
-      fr: 'Un été idéal pour vos enfants mêlant amusement et apprentissage : ateliers créatifs, activités culturelles et sportives. Programme actuellement fermé — restez informés.',
-      en: 'An ideal summer environment for your children blending fun and learning: creative workshops, cultural, sports, and recreational activities. Currently closed — stay tuned for the next batch.',
+      ar: 'ننشئ بيئة صيفية مثالية لأطفالكم تجمع بين المرح والتعليم: ورشات إبداعية، أنشطة ثقافية، رياضية، وترفيهية. البرنامج مغلق حالياً، تابعونا للإعلان عن الدفعة القادمة.',
+      fr: 'Un été idéal pour vos enfants mêlant amusement et apprentissage : ateliers créatifs, activités culturelles et sportives. Programme actuellement fermé, restez informés.',
+      en: 'An ideal summer environment for your children blending fun and learning: creative workshops, cultural, sports, and recreational activities. Currently closed, stay tuned for the next batch.',
     },
     objectives: {
       ar: ['تنمية الإبداع والمهارات الحركية', 'اكتساب صداقات جديدة', 'استثمار العطلة الصيفية بشكل إيجابي'],
@@ -1006,9 +1006,9 @@ export const coursesData: Course[] = [
       en: 'Participation certificate.',
     },
     schedule: {
-      ar: 'يوليو وأغسطس — الأحد، الثلاثاء، الخميس 10:00 إلى 13:00',
-      fr: 'Juillet-août — dimanche, mardi, jeudi 10h à 13h',
-      en: 'July–August — Sunday, Tuesday, Thursday 10:00 AM to 1:00 PM',
+      ar: 'يوليو وأغسطس، الأحد والثلاثاء والخميس من 10:00 إلى 13:00',
+      fr: 'Juillet-août : dimanche, mardi et jeudi, de 10h à 13h',
+      en: 'July–August: Sunday, Tuesday, and Thursday, 10:00 AM to 1:00 PM',
     },
   },
 ];
@@ -1027,9 +1027,9 @@ export const newsData: NewsArticle[] = [
     },
     tag: { ar: 'تسجيل', fr: 'Inscriptions', en: 'Enrollment' },
     excerpt: {
-      ar: 'أعلنت إدارة أسباير سكول عن فتح باب التسجيل للدورة الجديدة في جميع البرامج — الأماكن محدودة.',
-      fr: "La direction d'Aspire School annonce l'ouverture des inscriptions pour la nouvelle session dans tous les programmes — places limitées.",
-      en: 'Aspire School administration announces open registration for the new session across all programs — limited seats.',
+      ar: 'أعلنت إدارة أسباير سكول عن فتح باب التسجيل للدورة الجديدة في جميع البرامج، والأماكن محدودة.',
+      fr: "La direction d'Aspire School annonce l'ouverture des inscriptions pour la nouvelle session dans tous les programmes. Les places sont limitées.",
+      en: 'Aspire School administration announces open registration for the new session across all programs. Seats are limited.',
     },
     body: {
       ar: [
@@ -1105,17 +1105,17 @@ export const newsData: NewsArticle[] = [
       ar: [
         'أطلقت أسباير سكول برنامجها التحضيري الخاص بامتحان شهادة البكالوريا للسنة الحالية، موجهاً لتلاميذ شعب العلوم والرياضيات.',
         'يشمل البرنامج مراجعة شاملة، امتحانات تجريبية أسبوعية، وجلسات دعم نفسي قبل الامتحان.',
-        'الأماكن محدودة — سارعوا بالتسجيل.',
+        'الأماكن محدودة، سارعوا بالتسجيل.',
       ],
       fr: [
         "Aspire School a lancé son programme spécifique de préparation au BAC, destiné aux élèves des filières sciences et mathématiques.",
         'Il comprend une révision complète, des examens blancs hebdomadaires et des séances de préparation mentale avant l’examen.',
-        'Places limitées — inscrivez-vous rapidement.',
+        'Les places sont limitées, inscrivez-vous rapidement.',
       ],
       en: [
         'Aspire School has launched its dedicated BAC exam preparation program for this year, aimed at science and mathematics stream pupils.',
         'The program includes comprehensive revision, weekly mock exams, and mental preparation sessions before the exam.',
-        'Seats are limited — register soon.',
+        'Seats are limited, so register soon.',
       ],
     },
   },
@@ -1150,7 +1150,7 @@ export const newsData: NewsArticle[] = [
       en: [
         'Aspire School held a certificate ceremony for the previous cohort in the presence of parents and trainers.',
         'The ceremony featured motivational speeches and the distribution of completion certificates to the highest achievers.',
-        'Congratulations to everyone — see you next session with even more success.',
+        'Congratulations to everyone. See you next session with even more success.',
       ],
     },
   },
@@ -1223,9 +1223,9 @@ export const testimonialsData: Testimonial[] = [
     isSample: true,
     authorRole: { ar: 'والدة متكوّنة', fr: 'Mère d’une apprenante', en: 'Parent of a learner' },
     quote: {
-      ar: 'ابنتي سجّلت في ورشة الروبوتيك وكانت من أفضل التجارب — تعلّمت كثيراً واستمتعت في نفس الوقت.',
-      fr: 'Ma fille s’est inscrite à l’atelier robotique et c’était l’une des meilleures expériences — elle a appris beaucoup tout en s’amusant.',
-      en: 'My daughter joined the robotics workshop and it was one of the best experiences — she learned a lot while having fun.',
+      ar: 'ابنتي سجّلت في ورشة الروبوتيك وكانت من أفضل التجارب، تعلّمت كثيراً واستمتعت في نفس الوقت.',
+      fr: 'Ma fille s’est inscrite à l’atelier robotique et c’était l’une des meilleures expériences. Elle a beaucoup appris tout en s’amusant.',
+      en: 'My daughter joined the robotics workshop and it was one of the best experiences. She learned a lot while having fun.',
     },
   },
 ];

@@ -52,6 +52,7 @@ const ar: TranslationDict = {
   'common.phone': 'الهاتف',
   'common.instagram': 'إنستغرام',
   'common.facebook': 'فيسبوك',
+  'common.notProvided': 'غير محدد',
 
   'home.introKicker': 'من نحن',
   'home.introTitle': 'مركز تعليمي يصنع الفارق في الوادي',
@@ -318,7 +319,7 @@ const ar: TranslationDict = {
   'footer.contactInfo': 'معلومات الاتصال',
   'footer.rights': 'جميع الحقوق محفوظة',
   'footer.knowledgeIsPower': 'المعرفة قوة',
-  'footer.staticPrototype': 'واجهة أمامية توضيحية — قيد الربط مع الخدمات الخلفية',
+  'footer.staticPrototype': 'واجهة أمامية توضيحية، قيد الربط مع الخدمات الخلفية',
 
   'notFound.title': 'الصفحة غير موجودة',
   'notFound.body': 'عذراً، الصفحة التي تبحث عنها غير متوفرة أو تم نقلها.',
@@ -380,6 +381,7 @@ const fr: TranslationDict = {
   'common.phone': 'Téléphone',
   'common.instagram': 'Instagram',
   'common.facebook': 'Facebook',
+  'common.notProvided': 'Non renseigné',
 
   'home.introKicker': 'À propos',
   'home.introTitle': 'Un centre qui fait la différence à El Oued',
@@ -603,7 +605,7 @@ const fr: TranslationDict = {
   'register.again': 'Nouvelle inscription',
   'register.errorTitle': "Échec de l'envoi",
   'register.demoNote':
-    'Remarque : interface de démonstration. Aucune donnée n’est enregistrée en base — le branchement à Django REST Framework se fera ultérieurement.',
+    'Remarque : interface de démonstration. Aucune donnée n’est enregistrée en base. Le branchement à Django REST Framework se fera ultérieurement.',
   'register.stepOf': 'Étape {current} sur {total}',
   'register.backToHome': "Retour à l'accueil",
 
@@ -646,7 +648,7 @@ const fr: TranslationDict = {
   'footer.contactInfo': 'Contact',
   'footer.rights': 'Tous droits réservés',
   'footer.knowledgeIsPower': 'Le savoir est un pouvoir',
-  'footer.staticPrototype': 'Prototype frontend — branchement backend à venir',
+  'footer.staticPrototype': 'Prototype frontend, branchement backend à venir',
 
   'notFound.title': 'Page introuvable',
   'notFound.body': "Désolé, la page recherchée n'existe pas ou a été déplacée.",
@@ -670,7 +672,7 @@ const en: TranslationDict = {
   'nav.close': 'Close',
   'nav.language': 'Language',
 
-  'hero.badge': 'Private Language & Training Center — El Oued, Algeria',
+  'hero.badge': 'Private Language & Training Center in El Oued, Algeria',
   'hero.title': 'Your Journey to Knowledge and Success Starts Here',
   'hero.subtitle':
     'At Aspire School, academic support, BAC and BEM preparation, language courses, and hands-on professional training come together under one roof, everything you need to build your future.',
@@ -708,6 +710,7 @@ const en: TranslationDict = {
   'common.phone': 'Phone',
   'common.instagram': 'Instagram',
   'common.facebook': 'Facebook',
+  'common.notProvided': 'Not provided',
 
   'home.introKicker': 'Who we are',
   'home.introTitle': 'An educational center making the difference in El Oued',
@@ -931,7 +934,7 @@ const en: TranslationDict = {
   'register.again': 'Register another person',
   'register.errorTitle': 'Submission failed',
   'register.demoNote':
-    'Note: this is a demo interface. No data is saved to a real database yet — it will be connected to a Django REST API later.',
+    'Note: this is a demo interface. No data is saved to a real database yet. It will be connected to a Django REST API later.',
   'register.stepOf': 'Step {current} of {total}',
   'register.backToHome': 'Back to home',
 
@@ -974,7 +977,7 @@ const en: TranslationDict = {
   'footer.contactInfo': 'Contact info',
   'footer.rights': 'All rights reserved',
   'footer.knowledgeIsPower': 'Knowledge is Power',
-  'footer.staticPrototype': 'Static frontend prototype — backend integration coming',
+  'footer.staticPrototype': 'Static frontend prototype, backend integration coming',
 
   'notFound.title': 'Page not found',
   'notFound.body': 'Sorry, the page you are looking for does not exist or has been moved.',

@@ -47,7 +47,7 @@ function LanguageSwitcher({ onPick }: { onPick?: () => void }) {
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-label={t('nav.language')}
-        className="inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-bold text-charcoal-700 transition hover:bg-brand-50 hover:text-brand-700"
+        className="inline-flex items-center gap-1 rounded-lg px-2 py-2 text-sm font-bold text-charcoal-700 transition hover:bg-brand-50 hover:text-brand-700 whitespace-nowrap"
       >
         {LOCALE_META[locale].flag}
         {LOCALE_META[locale].nativeLabel}
@@ -116,7 +116,7 @@ export function Navbar() {
 
   const linkCls = ({ isActive }: { isActive: boolean }) =>
     cn(
-      'relative rounded-lg px-3 py-2 text-sm font-bold transition-colors',
+      'relative whitespace-nowrap rounded-lg px-1.5 py-2 text-xs font-bold transition-colors xl:px-2 xl:text-sm',
       isActive ? 'text-brand-700' : 'text-charcoal-600 hover:text-brand-700'
     );
 
@@ -127,24 +127,24 @@ export function Navbar() {
         scrolled ? 'bg-white/95 shadow-card backdrop-blur' : 'bg-white'
       )}
     >
-      <div className="container-app flex h-16 items-center justify-between gap-4 md:h-20">
-        <Link to={ROUTES.home} className="flex items-center gap-2.5" aria-label="ASPIRE SCHOOL — home">
+      <div className="container-app flex h-16 items-center justify-between gap-2 md:h-20 xl:gap-3">
+        <Link to={ROUTES.home} className="flex shrink-0 items-center gap-2" aria-label="ASPIRE SCHOOL home">
           <img
             src="/aspirelogo.png"
             alt=""
             className="size-10 rounded-xl object-cover shadow-card md:size-11"
           />
           <span className="leading-tight">
-            <span className="block font-display text-base font-extrabold tracking-wide text-charcoal-900 md:text-lg">
+            <span className="block whitespace-nowrap font-display text-sm font-extrabold tracking-wide text-charcoal-900 md:text-base xl:text-lg">
               ASPIRE <span className="text-brand-700">SCHOOL</span>
             </span>
-            <span className="block text-[11px] font-bold tracking-[0.18em] text-gold-500">
+            <span className="block whitespace-nowrap text-[9px] font-bold tracking-[0.16em] text-gold-500 md:text-[10px]">
               {t('footer.knowledgeIsPower').toUpperCase()}
             </span>
           </span>
         </Link>
 
-        <nav className="hidden items-center gap-0.5 lg:flex" aria-label="Main">
+        <nav className="hidden shrink-0 items-center gap-0 lg:flex" aria-label="Main">
           {NAV.map((item) =>
             item.mega ? (
               <div
@@ -189,19 +189,19 @@ export function Navbar() {
           )}
         </nav>
 
-        <div className="flex items-center gap-1.5">
+        <div className="flex shrink-0 items-center gap-1">
           <div className="hidden md:block">
             <LanguageSwitcher />
           </div>
           <a
             href={`tel:${SITE.phoneInternational}`}
-            className="hidden items-center gap-2 rounded-xl border-2 border-brand-700 px-4 py-2 text-sm font-bold text-brand-700 transition hover:bg-brand-700 hover:text-white xl:inline-flex"
+            className="hidden items-center gap-1.5 whitespace-nowrap rounded-xl border-2 border-brand-700 px-2.5 py-2 text-xs font-bold text-brand-700 transition hover:bg-brand-700 hover:text-white xl:inline-flex xl:px-3 xl:text-sm"
           >
             <Phone className="size-4" aria-hidden />
             <span dir="ltr">{SITE.phone}</span>
           </a>
           <div className="hidden md:block">
-            <LinkButton to={ROUTES.register} variant="primary" size="sm">
+            <LinkButton to={ROUTES.register} variant="primary" size="sm" className="whitespace-nowrap px-2.5 md:text-xs xl:px-3 xl:text-sm">
               {t('nav.register')}
             </LinkButton>
           </div>

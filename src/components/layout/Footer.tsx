@@ -100,7 +100,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="container-app flex flex-col items-center justify-between gap-2 py-5 text-xs text-white/50 sm:flex-row">
           <p>
-            © {year} ASPIRE SCHOOL — {t('footer.rights')}
+            © {year} ASPIRE SCHOOL · {t('footer.rights')}
           </p>
           <p>{t('footer.staticPrototype')}</p>
         </div>

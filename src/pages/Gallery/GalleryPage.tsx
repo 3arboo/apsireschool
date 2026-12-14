@@ -44,7 +44,7 @@ export default function GalleryPage() {
         <div className="container-app">
           <p className="mb-6 flex items-center justify-center gap-2 text-sm font-semibold text-charcoal-500">
             <Expand className="size-4" aria-hidden />
-            {t('gallery.lightboxHint')} — {items.length} {t('gallery.imagesCount')}
+            {t('gallery.lightboxHint')}: {items.length} {t('gallery.imagesCount')}
           </p>
 
           <div className="mb-8 flex flex-wrap justify-center gap-2" role="group" aria-label={t('gallery.title')}>
