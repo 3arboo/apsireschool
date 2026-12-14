@@ -49,7 +49,6 @@ function LanguageSwitcher({ onPick }: { onPick?: () => void }) {
         aria-label={t('nav.language')}
         className="inline-flex items-center gap-1 rounded-lg px-2 py-2 text-sm font-bold text-charcoal-700 transition hover:bg-brand-50 hover:text-brand-700 whitespace-nowrap"
       >
-        {LOCALE_META[locale].flag}
         {LOCALE_META[locale].nativeLabel}
         <ChevronDown className={cn('size-4 transition-transform', open && 'rotate-180')} aria-hidden />
       </button>
